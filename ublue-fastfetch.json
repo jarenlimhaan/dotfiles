@@ -1,0 +1,5 @@
+{
+  "fastfetch-config": "/usr/share/ublue-os/fastfetch.jsonc",
+  "logo-directory": "/var/home/jaren/.config/fastfetch/logos",
+  "shuffle-logo": true
+}

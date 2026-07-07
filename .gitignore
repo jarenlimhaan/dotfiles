@@ -1,0 +1,51 @@
+# Ignore everything by default; explicitly allow portable dotfiles below.
+*
+
+# Repo metadata.
+!.gitignore
+
+# Terminal and prompt.
+!ghostty/
+!ghostty/**
+!ohmyposh/
+!ohmyposh/config.json
+
+# CLI tools.
+!atuin/
+!atuin/config.toml
+!glow/
+!glow/glow.yml
+!fastfetch/
+!fastfetch/logos/
+!fastfetch/logos/custom.txt
+!ublue-fastfetch.json
+
+# Editor preferences.
+!Code/
+!Code/User/
+!Code/User/settings.json
+
+# Desktop preferences that are reasonably portable.
+!user-dirs.dirs
+!user-dirs.locale
+!gtk-3.0/
+!gtk-3.0/bookmarks
+!background
+
+# Explicitly keep sensitive/runtime state ignored even if patterns change later.
+gsconnect/
+pulse/
+goa-1.0/
+mozilla/
+ibus/
+org.gnome.Ptyxis/
+dconf/
+evolution/
+go/
+mozc/
+nautilus/
+systemd/
+toolbox/
+.gsd-keyboard.settings-ported
+gnome-initial-setup-done
+no-show-user-motd
